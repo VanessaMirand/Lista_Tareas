@@ -2,13 +2,10 @@
 
 # Lista de Tareas
 
-Proyecto desarrollado por Sofía Clavijo.
-
-Este proyecto fue basado en:
-https://github.com/JuanCamiloGanan/Programacion-para-dispositivos-moviles
+Proyecto desarrollado por Vanessa Miranda.
 
 ## Descripción
 Aplicación de lista de tareas para dispositivos móviles.
 
 ## Autor
-Sofía Clavijo
+Vanessa Miranda
